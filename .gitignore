@@ -1,6 +1,10 @@
 data/
 .venv/
-runs/
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/colony_counter/
+!runs/detect/colony_counter_v2/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/

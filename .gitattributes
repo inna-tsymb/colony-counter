@@ -1,0 +1,2 @@
+runs/detect/colony_counter/weights/*.pt filter=lfs diff=lfs merge=lfs -text
+runs/detect/colony_counter_v2/weights/*.pt filter=lfs diff=lfs merge=lfs -text
