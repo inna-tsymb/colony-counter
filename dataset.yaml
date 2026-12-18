@@ -1,0 +1,7 @@
+path: /mnt/g/inna/projects/colony-counter/data/merged
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: colony
